@@ -1,20 +1,5 @@
 # Advanced Python Mastery
 
-Copyright (C) 2007-2023 
-David Beazley (dave@dabeaz.com) 
-http://www.dabeaz.com
-
-Welcome to the Python Mastery course. This
-directory, `pythonmaster` is where you find support files
-related to the class exercises.  It is also where you will be doing
-your work.
-
-This course requires the use of Python 3.6 or newer.  If you are
-using Python 2, most of the material still applies, but you will
-have to make minor code modifications here and there. 
-
-- [`PythonMastery.pdf`](../PythonMastery.pdf) is a PDF that contains
-all of the presentation slides.
 
 - The [`Exercises/`](index.md) folder is where you
 find all the class exercises.
